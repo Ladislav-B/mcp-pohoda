@@ -30,7 +30,7 @@ Nastavení mServeru v Pohodě
 ---------------------------
 
 Před použitím MCP serveru je potřeba v Pohodě zapnout a nakonfigurovat mServer.
-Podrobný návod s obrázky najdete v původní [PHP verzi](pohoda-mcp-php/readme.md#nastavení-mserveru-v-pohodě).
+Podrobný návod s obrázky najdete na stránkách [Pohoda](https://www.stormware.cz/pohoda/xml/mserver/nastaveni/).
 
 1. V programu Pohoda: **Účetní jednotky > Databáze > POHODA mServer**.
 2. Vytvořte novou instanci (Nastavte Název, Účetní jednotku a Port, např. 444).
